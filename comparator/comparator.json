@@ -1,0 +1,38 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "KawaguchiSilverman",
+  "definition_names": [],
+  "theorem_names": [
+    "KawaguchiSilverman.sec1_hasArithDeg_iff",
+    "KawaguchiSilverman.lemma_2_1_i_lower",
+    "KawaguchiSilverman.lemma_2_1_i",
+    "KawaguchiSilverman.lemma_2_1_ii_seq",
+    "KawaguchiSilverman.lemma_2_1_ii_dense",
+    "KawaguchiSilverman.lemma_2_1_ii",
+    "KawaguchiSilverman.lemma_2_1_iii",
+    "KawaguchiSilverman.lemma_2_1_iii_finite",
+    "KawaguchiSilverman.lemma_2_1_iv",
+    "KawaguchiSilverman.lemma_2_1_iv_product",
+    "KawaguchiSilverman.lemma_2_2",
+    "KawaguchiSilverman.lemma_2_4_i",
+    "KawaguchiSilverman.lemma_2_4_ii",
+    "KawaguchiSilverman.thm_2_5_elliptic",
+    "KawaguchiSilverman.thm_2_5_hyperbolic",
+    "KawaguchiSilverman.step_3_3_lower",
+    "KawaguchiSilverman.thm_1_1",
+    "KawaguchiSilverman.step_3_1_upper",
+    "KawaguchiSilverman.thm_1_1_selfcontained",
+    "KawaguchiSilverman.thm_4_1_parabolic",
+    "KawaguchiSilverman.thm_4_1_hyperbolic_pos",
+    "KawaguchiSilverman.thm_4_1_hyperbolic",
+    "KawaguchiSilverman.prop_6_3_rigidity",
+    "KawaguchiSilverman.lemma_6_1_spectral",
+    "KawaguchiSilverman.lemma_6_1"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
