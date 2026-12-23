@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-23 16:01:45 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 7d81d0c110d42de984cfbe10672c4daf5bdffde5e61ee92d55b952548ddb6083
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-23 16:01:44 UTC (signed by DigiCert, serial 0xEE9EF889C8D272B001C274F455A9CFAE; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-23 16:01 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981326 at 2026-12-23 16:18:15 UTC (block hash 00000000000000000000d362d6748ed3f88e9c943526f8f3ab5604e5b5723f74; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -23,8 +23,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 7d81d0c110d42de984cfbe10672c4daf5bdffde5e61ee92d55b952548ddb6083) at 2026-12-23 16:01:44 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): kawaguchi_silverman_function_fields_v2_frozen.pdf.tsr certifies kawaguchi_silverman_function_fields_v2_frozen.pdf (SHA-256 1b2448653c92c79be5b185c89dca61e8c52bc50cc8c2639e15ef3ae5aaa9c7b9) at 2026-12-23 16:01:44 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 7d81d0c110d42de984cfbe10672c4daf5bdffde5e61ee92d55b952548ddb6083) — Pending Bitcoin confirmation — submitted 2026-12-23 16:01 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): kawaguchi_silverman_function_fields_v2_frozen.pdf.ots certifies kawaguchi_silverman_function_fields_v2_frozen.pdf (SHA-256 1b2448653c92c79be5b185c89dca61e8c52bc50cc8c2639e15ef3ae5aaa9c7b9) — Pending Bitcoin confirmation — submitted 2026-12-23 16:01 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 7d81d0c110d42de984cfbe10672c4daf5bdffde5e61ee92d55b952548ddb6083) — Confirmed in Bitcoin block #981326 at 2026-12-23 16:18:15 UTC (block 00000000000000000000d362d6748ed3f88e9c943526f8f3ab5604e5b5723f74).
+- OpenTimestamps (.ots): kawaguchi_silverman_function_fields_v2_frozen.pdf.ots certifies kawaguchi_silverman_function_fields_v2_frozen.pdf (SHA-256 1b2448653c92c79be5b185c89dca61e8c52bc50cc8c2639e15ef3ae5aaa9c7b9) — Confirmed in Bitcoin block #981326 at 2026-12-23 16:18:15 UTC (block 00000000000000000000d362d6748ed3f88e9c943526f8f3ab5604e5b5723f74).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
